@@ -119,3 +119,8 @@ on2_hotspring|Japanese hot spring bath
 on2_noren|onsen noren
 sp2_snowfest|Sapporo Snow Festival sculpture
 sp2_yukimatsuri|Yuki Matsuri
+tk3_jp|トキワ荘
+tk3_museum|トキワ荘マンガミュージアム
+tk3_shiina|Shiinamachi
+tk3_hanasaki|Minami-Nagasaki Hanasaki Park
+tk3_ochiai|Ochiai-minami-nagasaki Station
