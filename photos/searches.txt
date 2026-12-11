@@ -124,3 +124,9 @@ tk3_museum|トキワ荘マンガミュージアム
 tk3_shiina|Shiinamachi
 tk3_hanasaki|Minami-Nagasaki Hanasaki Park
 tk3_ochiai|Ochiai-minami-nagasaki Station
+fb_dorayaki|dorayaki
+fb_katsudon|katsudon
+fb_curry|Japanese curry rice
+fb_crepe|Harajuku crepe
+fb_onigiri|onigiri
+fb_mochi|daifuku
