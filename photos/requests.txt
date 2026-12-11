@@ -94,3 +94,4 @@ pd_fb_curry_2.jpg|Beef curry rice 003.jpg
 pd_fb_onigiri_1.jpg|Onigiri 001.jpg
 pd_fb_crepe_0.jpg|Crêpes - Takeshita street - Tokyo - DSC07883.JPG
 pd_fb_dorayaki_4.jpg|Dorayaki 004.jpg
+pd_sp_festival_0.jpg|2014 Navy Misawa Snow Team at 65th Annual Sapporo Snow Festival 140206-N-ZI955-032.jpg
