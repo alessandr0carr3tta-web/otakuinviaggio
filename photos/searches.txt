@@ -70,3 +70,36 @@ ls_kuki|Washimiya Kuki Saitama
 ls_wstation|Washinomiya Station Tobu
 fd_zoni2|O-zoni
 kr_palace2|Gyeongbokgung gate
+km_shrine|Kanda Myojin
+km_gate|Kanda Shrine gate Zuishinmon
+km_ema|Kanda Myojin ema
+km_hatsu|Kanda Myojin New Year
+ak_street|Akihabara Chuo-dori
+ak_radio|Akihabara Radio Kaikan
+ak_gacha|gashapon machines
+ak_retro|Super Potato Akihabara
+fa_ramen|ramen bowl
+fa_melon|melonpan
+fa_omu|omurice
+fa_dango|dango
+fa_taiyaki|taiyaki
+sg_snow|Shirakawa-go winter
+sg_light|Shirakawa-go light up
+sg_hachiman|Shirakawa Hachiman shrine
+sg_ogimachi|Ogimachi gassho-zukuri
+tk_museum|Tokiwaso Manga Museum
+tk_street|Minami-Nagasaki Toshima
+tk_tezuka|Osamu Tezuka
+tk_manga|manga books shelf
+mb_nakano|Nakano Broadway
+mb_mandarake|Mandarake
+mb_bookoff|Book Off store
+mb_figures|anime figures shop
+on_rotenburo|rotenburo
+on_kusatsu|Kusatsu Onsen yubatake
+on_ginzan|Ginzan Onsen snow
+on_bath|onsen bath interior
+sp_festival|Sapporo Snow Festival
+sp_odori|Odori Park Sapporo snow
+sp_tower|Sapporo TV Tower winter
+sp_ice|ice sculpture Sapporo
