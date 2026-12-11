@@ -103,3 +103,19 @@ sp_festival|Sapporo Snow Festival
 sp_odori|Odori Park Sapporo snow
 sp_tower|Sapporo TV Tower winter
 sp_ice|ice sculpture Sapporo
+km2_kanda|Kanda Shrine Tokyo
+km2_ema|ema Kanda Shrine
+km2_akiba|Akihabara station Electric Town
+sg2_snow|Shirakawa-go snow
+sg2_illum|Shirakawago illumination
+sg2_view|Shiroyama viewpoint Shirakawa-go
+tk2_tokiwa|Tokiwa-so
+tk2_monument|Tokiwaso monument
+tk2_manga|manga
+mb2_bookoff|BOOKOFF Japan
+mb2_manga|used manga bookstore Japan
+on2_onsen|onsen
+on2_hotspring|Japanese hot spring bath
+on2_noren|onsen noren
+sp2_snowfest|Sapporo Snow Festival sculpture
+sp2_yukimatsuri|Yuki Matsuri
